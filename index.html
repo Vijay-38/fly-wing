@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /><link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Mobile-friendly viewport with multi-touch support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="car-racer" />
+    <meta name="theme-color" content="#000000" />
+    <title>car-racer</title>
+    <style>
+      html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /* THIS FIXES THE WHITE NOTCH */
+  background-color: black;
+  /* Disable double-tap zoom on mobile */
+  touch-action: pan-x pan-y;
+  /* Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Prevent callout menu on long press */
+  -webkit-touch-callout: none;
+}
+
+#root {
+  display: block;
+  width: 100% !important;
+  height: 100vh !important;
+  /* Prevent text selection */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Fast tap response for interactive elements */
+button, [role="button"], div[style*="cursor: pointer"], div[style*="cursor: grab"] {
+  -webkit-tap-highlight-color: transparent;
+  pointer-events: auto;
+}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
